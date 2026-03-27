@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Device Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="title-group">
+            <h2>Device Management</h2>
+            <span class="total-count">Total 4 Devices</span>
+        </div>
+        <button class="btn-add">+ Add Device</button>
+    </div>
+
+    <table class="device-table">
+        <thead>
+        <tr>
+            <th>DEVICE NAME</th>
+            <th>LOCATION</th>
+            <th>STATUS</th>
+            <th>BATTERY</th>
+            <th>ACTIONS</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>
+                <div class="device-cell">
+                    <div class="icon bg-yellow"></div>
+                    <span class="name">Smart Bulb A</span>
+                </div>
+            </td>
+            <td>Living Room</td>
+            <td><span class="badge online"><span class="dot"></span> Online</span></td>
+            <td>
+                <div class="battery-group">
+                    <div class="battery-bar"><div class="fill" style="width: 85%;"></div></div>
+                    <span class="percent">85%</span>
+                </div>
+            </td>
+            <td><button class="btn-edit">Edit</button></td>
+        </tr>
+
+        <tr>
+            <td>
+                <div class="device-cell">
+                    <div class="icon bg-orange"></div>
+                    <span class="name">Main Thermostat</span>
+                </div>
+            </td>
+            <td>Hallway</td>
+            <td><span class="badge offline"><span class="dot"></span> Offline</span></td>
+            <td>
+                <div class="battery-group">
+                    <div class="battery-bar"><div class="fill low" style="width: 15%;"></div></div>
+                    <span class="percent text-low">15%</span>
+                </div>
+            </td>
+            <td><button class="btn-edit">Edit</button></td>
+        </tr>
+
+        <tr>
+            <td>
+                <div class="device-cell">
+                    <div class="icon bg-purple"></div>
+                    <span class="name">Coffee Maker Plug</span>
+                </div>
+            </td>
+            <td>Kitchen</td>
+            <td><span class="badge online"><span class="dot"></span> Online</span></td>
+            <td><span class="plugged-text">Plugged In</span></td>
+            <td><button class="btn-edit">Edit</button></td>
+        </tr>
+
+        <tr>
+            <td>
+                <div class="device-cell">
+                    <div class="icon bg-blue"></div>
+                    <span class="name">Front Door Camera</span>
+                </div>
+            </td>
+            <td>Porch</td>
+            <td><span class="badge standby"><span class="dot"></span> Standby</span></td>
+            <td>
+                <div class="battery-group">
+                    <div class="battery-bar"><div class="fill" style="width: 60%;"></div></div>
+                    <span class="percent">60%</span>
+                </div>
+            </td>
+            <td><button class="btn-edit">Edit</button></td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>

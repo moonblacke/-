@@ -1,0 +1,112 @@
+body {
+    background-color: #f8fafc;
+    font-family: "Malgun Gothic", dotum, sans-serif;
+    padding: 50px;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.title-group h2 { margin: 0; font-size: 22px; color: #1e293b; }
+.total-count { font-size: 13px; color: #94a3b8; margin-top: 5px; display: block; }
+
+.btn-add {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.device-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.device-table th {
+    text-align: left;
+    font-size: 11px;
+    color: #94a3b8;
+    padding: 15px 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.device-table td {
+    padding: 20px 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.device-cell { display: flex; align-items: center; gap: 12px; }
+.icon { width: 34px; height: 34px; border-radius: 8px; }
+.name { font-weight: 600; color: #475569; }
+
+.bg-yellow { background: #fef08a; }
+.bg-orange { background: #ffedd5; }
+.bg-purple { background: #ede9fe; }
+.bg-blue   { background: #dbeafe; }
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.dot { width: 6px; height: 6px; border-radius: 50%; }
+
+.online { background: #ecfdf5; color: #10b981; }
+.online .dot { background: #10b981; }
+
+.offline { background: #fef2f2; color: #ef4444; }
+.offline .dot { background: #ef4444; }
+
+.standby { background: #fffbeb; color: #f59e0b; }
+.standby .dot { background: #f59e0b; }
+
+.battery-group { display: flex; align-items: center; gap: 10px; }
+.battery-bar {
+    width: 50px;
+    height: 6px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill { height: 100%; background: #10b981; }
+.fill.low { background: #ef4444; }
+
+.percent { font-size: 13px; color: #94a3b8; }
+.text-low { color: #ef4444; font-weight: bold; }
+.plugged-text { font-size: 13px; color: #cbd5e1; font-style: italic; }
+
+.btn-edit {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 6px 14px;
+    border-radius: 6px;
+    color: #64748b;
+    font-size: 13px;
+    cursor: pointer;
+}
+.btn-edit:hover { background: #f8fafc; }
